@@ -1,0 +1,81 @@
+body{
+    background-image: url("assets/images/background-pattern-desktop.svg");
+    background-repeat: no-repeat;
+    background-size: auto;
+    background-color: hsl(275, 100%, 97%);
+}
+
+@font-face {
+  font-family: "Work Sans";
+  src: url("../assets/fonts/static/WorkSans-Italic-VariableFont_wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+.container{
+    max-width: 500px;
+    margin: 200px auto;
+    padding: 40px;
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); 
+}
+
+.title{
+    color: hsl(292, 42%, 14%);
+    font-size: 25px;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.question-header-1{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.question-header{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.question{
+    color: hsl(292, 42%, 14%);
+}
+
+.answer-1{
+    color:hsl(292, 16%, 49%);
+    line-height: 1.5;
+    font-size: 17px;
+}
+
+th , tr{
+    border-top: 1px solid hsl(275, 100%, 97%);
+}
+
+:hover{
+    color: hsl(293, 59%, 38%);
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .container{
+        margin: 100px auto;
+        padding: 20px;
+    }
+}
+
+.answer {
+  display: none;
+  padding: 10px 0;
+  font-weight: 400;
+}
+
+.answer.show {
+  display: block;
+}
